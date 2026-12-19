@@ -756,6 +756,48 @@
       "author": "HSgod",
       "source": "https://github.com/HSgod/ViceTuner",
       "details_url": "https://github.com/HSgod/ViceTuner#readme"
+    },
+    {
+      "id": "ps5-mvfg-auto",
+      "name": "PS5 MVFG (auto-launcher)",
+      "filename": "auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "description": "Frame generation for PS5 games (30 to 60 and 40 to 120 fps) with an in-game menu, for PS5 and PS5 Pro. Recommended: send once after jailbreaking and it arms at every game launch. Needs your own Lossless.dll at /data/ps5-lsfg/.",
+      "version": "v0.9",
+      "last_update": "2026-12-04",
+      "category": "Cheats & Modding",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "details_url": "https://github.com/Swordpdf/ps5-mvfg#readme"
+    },
+    {
+      "id": "ps5-mvfg",
+      "name": "PS5 MVFG (single launch)",
+      "filename": "mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
+      "description": "Same frame generation, menu and settings as the auto-launcher, but for one launch only. Needs your own Lossless.dll at /data/ps5-lsfg/.",
+      "version": "v0.9",
+      "last_update": "2026-12-04",
+      "category": "Cheats & Modding",
+      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "details_url": "https://github.com/Swordpdf/ps5-mvfg#readme"
+    },
+    {
+      "id": "gk-lzp-lsfg",
+      "name": "GK LZP LSFG",
+      "filename": "gk-lzp-lsfg.elf",
+      "url": "https://github.com/gangouskhan/gk-lzp-lsfg/releases/download/v0.9/gk-lzp-lsfg.elf",
+      "description": "GTA VI 2x LSFG frame generation with dynamic render scale, 4K/120 Hz VRR. Discontinued by its author in favor of MVFG. Tested only on a base PS5 at FW 13.60; needs a private lossless.pack built from your own Lossless Scaling DLL.",
+      "version": "v0.9",
+      "last_update": "2026-12-03",
+      "category": "Cheats & Modding",
+      "checksum": "b866769e4f8f5e0aed19e0c7d1d726db2c17ef906ca62f70d28376939f9dc088",
+      "author": "gangouskhan",
+      "source": "https://github.com/gangouskhan/gk-lzp-lsfg",
+      "details_url": "https://github.com/gangouskhan/gk-lzp-lsfg#readme"
     }
   ]
 }
