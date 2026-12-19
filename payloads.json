@@ -1,5 +1,6 @@
 {
   "name": "firmanjml's PS5 Payloads",
+  "icons_url": "icons.json",
   "payloads": [
     {
       "id": "etahen",
@@ -13,7 +14,8 @@
       "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
       "author": "etaHEN",
       "source": "https://github.com/etaHEN/etaHEN",
-      "details_url": "https://github.com/etaHEN/etaHEN#readme"
+      "details_url": "https://github.com/etaHEN/etaHEN#readme",
+      "icon_key": "etahen"
     },
     {
       "id": "nexhen",
@@ -27,7 +29,8 @@
       "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
       "author": "ItsJokerZz",
       "source": "https://github.com/ItsJokerZz/nexHEN",
-      "details_url": "https://github.com/ItsJokerZz/nexHEN#readme"
+      "details_url": "https://github.com/ItsJokerZz/nexHEN#readme",
+      "icon_key": "nexhen"
     },
     {
       "id": "onionhen",
@@ -41,7 +44,8 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN",
-      "details_url": "https://github.com/aydencharles/onionHEN#readme"
+      "details_url": "https://github.com/aydencharles/onionHEN#readme",
+      "icon_key": "onionhen"
     },
     {
       "id": "kstuff-ng",
@@ -55,7 +59,8 @@
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng",
-      "details_url": "https://github.com/EchoStretch/kstuff-ng#readme"
+      "details_url": "https://github.com/EchoStretch/kstuff-ng#readme",
+      "icon_key": "kstuff-ng"
     },
     {
       "id": "elfldr",
@@ -83,7 +88,8 @@
       "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1",
       "author": "itsPLK",
       "source": "https://github.com/itsPLK/ps5-unified-autoloader",
-      "details_url": "https://github.com/itsPLK/ps5-unified-autoloader#readme"
+      "details_url": "https://github.com/itsPLK/ps5-unified-autoloader#readme",
+      "icon_key": "ps5-unified-autoloader"
     },
     {
       "id": "ftpsrv",
@@ -97,7 +103,8 @@
       "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
       "author": "ps5-payload-dev",
       "source": "https://github.com/ps5-payload-dev/ftpsrv",
-      "details_url": "https://github.com/ps5-payload-dev/ftpsrv#readme"
+      "details_url": "https://github.com/ps5-payload-dev/ftpsrv#readme",
+      "icon_key": "ftpsrv"
     },
     {
       "id": "nanodns",
@@ -111,7 +118,8 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "source": "https://github.com/drakmor/nanoDNS",
-      "details_url": "https://github.com/drakmor/nanoDNS#readme"
+      "details_url": "https://github.com/drakmor/nanoDNS#readme",
+      "icon_key": "nanodns"
     },
     {
       "id": "nanodns-encore",
@@ -125,7 +133,8 @@
       "checksum": "22122bd8c0a7f31e249e05849cc27182534c23e02fd0c34b3ae738b7ea439dde",
       "author": "niakw",
       "source": "https://github.com/niakw/nanoDNS-Encore",
-      "details_url": "https://github.com/niakw/nanoDNS-Encore#readme"
+      "details_url": "https://github.com/niakw/nanoDNS-Encore#readme",
+      "icon_key": "nanodns-encore"
     },
     {
       "id": "ps5-web-file-manager",
@@ -139,7 +148,8 @@
       "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
-      "details_url": "https://github.com/owendswang/ps5-web-file-manager#readme"
+      "details_url": "https://github.com/owendswang/ps5-web-file-manager#readme",
+      "icon_key": "ps5-web-file-manager"
     },
     {
       "id": "bfpilot",
@@ -153,7 +163,8 @@
       "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/BFpilot",
-      "details_url": "https://github.com/ItsBlurf/BFpilot#readme"
+      "details_url": "https://github.com/ItsBlurf/BFpilot#readme",
+      "icon_key": "bfpilot"
     },
     {
       "id": "kraken-mount",
@@ -167,7 +178,8 @@
       "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
       "author": "quer3q",
       "source": "https://github.com/quer3q/kraken-mount",
-      "details_url": "https://github.com/quer3q/kraken-mount#readme"
+      "details_url": "https://github.com/quer3q/kraken-mount#readme",
+      "icon_key": "kraken-mount"
     },
     {
       "id": "shadowmountplus",
@@ -181,7 +193,8 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "source": "https://github.com/drakmor/shadowMountPlus",
-      "details_url": "https://github.com/drakmor/shadowMountPlus#readme"
+      "details_url": "https://github.com/drakmor/shadowMountPlus#readme",
+      "icon_key": "shadowmountplus"
     },
     {
       "id": "cheatrunner",
@@ -195,7 +208,8 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "source": "https://github.com/notmaj0r/CheatRunner",
-      "details_url": "https://github.com/notmaj0r/CheatRunner#readme"
+      "details_url": "https://github.com/notmaj0r/CheatRunner#readme",
+      "icon_key": "cheatrunner"
     },
     {
       "id": "cheatspecter",
@@ -209,7 +223,8 @@
       "checksum": "fce1aedab800c4f2076cca63aa1f11a8012669572e9a26a8a9b0d0dc2092f18d",
       "author": "TiagoVal97",
       "source": "https://github.com/TiagoVal97/cheatspecter",
-      "details_url": "https://github.com/TiagoVal97/cheatspecter#readme"
+      "details_url": "https://github.com/TiagoVal97/cheatspecter#readme",
+      "icon_key": "cheatspecter"
     },
     {
       "id": "gta6-web-menu",
@@ -223,7 +238,8 @@
       "checksum": "815385393ddaf94cecd97fd06db96854f842a139a05cf7c7ad54162a623e56dc",
       "author": "firmanjml",
       "source": "https://github.com/firmanjml/gta6-web-menu",
-      "details_url": "https://github.com/firmanjml/gta6-web-menu#readme"
+      "details_url": "https://github.com/firmanjml/gta6-web-menu#readme",
+      "icon_key": "gta6-web-menu"
     },
     {
       "id": "grand-theft-menu",
@@ -237,7 +253,8 @@
       "checksum": "ebef47e80f4861ebb0b1aa918d870c47f4dc93992f12a4213811c90c95eebbdb",
       "author": "APOTHEKKER",
       "source": "https://github.com/APOTHEKKER/GrandTheftMenu",
-      "details_url": "https://github.com/APOTHEKKER/GrandTheftMenu#readme"
+      "details_url": "https://github.com/APOTHEKKER/GrandTheftMenu#readme",
+      "icon_key": "grandtheftmenu"
     },
     {
       "id": "grand-theft-menu-vt",
@@ -251,7 +268,8 @@
       "checksum": "e6c2cf469c6905a990431bede2cc990d4593c153176787622280877425d8788f",
       "author": "APOTHEKKER",
       "source": "https://github.com/APOTHEKKER/GrandTheftMenu",
-      "details_url": "https://github.com/APOTHEKKER/GrandTheftMenu#readme"
+      "details_url": "https://github.com/APOTHEKKER/GrandTheftMenu#readme",
+      "icon_key": "grandtheftmenu"
     },
     {
       "id": "ps5debug-ng",
@@ -265,7 +283,8 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "Pharaoh2k",
       "source": "https://github.com/Pharaoh2k/ps5debug-NG",
-      "details_url": "https://github.com/Pharaoh2k/ps5debug-NG#readme"
+      "details_url": "https://github.com/Pharaoh2k/ps5debug-NG#readme",
+      "icon_key": "ps5debug-ng"
     },
     {
       "id": "np-fake-signin",
@@ -279,7 +298,8 @@
       "checksum": "6a38ee251b2252ae6752bf23f4f22d970d449731cfe69c1f513f18670efd5314",
       "author": "earthonion",
       "source": "https://github.com/earthonion/np-fake-signin",
-      "details_url": "https://github.com/earthonion/np-fake-signin#readme"
+      "details_url": "https://github.com/earthonion/np-fake-signin#readme",
+      "icon_key": "np-fake-signin"
     },
     {
       "id": "ps5-account-activator",
@@ -293,7 +313,8 @@
       "checksum": "92ef418c503aea340b058485b42f917f2ceedcc4b64acd6867d20cc30c9e93ff",
       "author": "Epinorr",
       "source": "https://github.com/Epinorr/ps5-account-activator",
-      "details_url": "https://github.com/Epinorr/ps5-account-activator#readme"
+      "details_url": "https://github.com/Epinorr/ps5-account-activator#readme",
+      "icon_key": "ps5-account-activator"
     },
     {
       "id": "haul",
@@ -307,7 +328,8 @@
       "checksum": "aa837ed8d858195e9b332586112d519e167bea6f9d93d467ab6f9e96556dfe09",
       "author": "dang3rzone",
       "source": "https://github.com/dang3rzone/haul",
-      "details_url": "https://github.com/dang3rzone/haul#readme"
+      "details_url": "https://github.com/dang3rzone/haul#readme",
+      "icon_key": "haul"
     },
     {
       "id": "ps5-disk-space-analyzer",
@@ -321,7 +343,8 @@
       "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
       "author": "igorwojda",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
-      "details_url": "https://github.com/igorwojda/ps5-disk-space-analyzer#readme"
+      "details_url": "https://github.com/igorwojda/ps5-disk-space-analyzer#readme",
+      "icon_key": "ps5-disk-space-analyzer"
     },
     {
       "id": "ps4mount",
@@ -335,7 +358,8 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "source": "https://github.com/gasb07/ps4mount",
-      "details_url": "https://github.com/gasb07/ps4mount#readme"
+      "details_url": "https://github.com/gasb07/ps4mount#readme",
+      "icon_key": "ps4mount"
     },
     {
       "id": "ps5-dump-forge",
@@ -349,7 +373,8 @@
       "checksum": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883",
       "author": "quer3q",
       "source": "https://github.com/quer3q/ps5-dump-forge",
-      "details_url": "https://github.com/quer3q/ps5-dump-forge#readme"
+      "details_url": "https://github.com/quer3q/ps5-dump-forge#readme",
+      "icon_key": "ps5-dump-forge"
     },
     {
       "id": "garlic-savemgr",
@@ -363,7 +388,8 @@
       "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
-      "details_url": "https://github.com/earthonion/garlic-savemgr#readme"
+      "details_url": "https://github.com/earthonion/garlic-savemgr#readme",
+      "icon_key": "garlic-savemgr"
     },
     {
       "id": "hearbridge",
@@ -377,7 +403,8 @@
       "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
       "author": "X-F1REBALL-X",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
-      "details_url": "https://github.com/X-F1REBALL-X/HearBridge-PS5#readme"
+      "details_url": "https://github.com/X-F1REBALL-X/HearBridge-PS5#readme",
+      "icon_key": "hearbridge-ps5"
     },
     {
       "id": "prefbar",
@@ -391,7 +418,8 @@
       "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
       "author": "X1NONs",
       "source": "https://github.com/X1NONs/PrefBar",
-      "details_url": "https://github.com/X1NONs/PrefBar#readme"
+      "details_url": "https://github.com/X1NONs/PrefBar#readme",
+      "icon_key": "prefbar"
     },
     {
       "id": "hush",
@@ -405,7 +433,8 @@
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
       "source": "https://github.com/disco-trooper/hush",
-      "details_url": "https://github.com/disco-trooper/hush#readme"
+      "details_url": "https://github.com/disco-trooper/hush#readme",
+      "icon_key": "hush"
     },
     {
       "id": "orbit-play-ps5",
@@ -419,7 +448,8 @@
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
       "source": "https://github.com/saawant12/orbit-play-ps5",
-      "details_url": "https://github.com/saawant12/orbit-play-ps5#readme"
+      "details_url": "https://github.com/saawant12/orbit-play-ps5#readme",
+      "icon_key": "orbit-play-ps5"
     },
     {
       "id": "websrv",
@@ -447,7 +477,8 @@
       "checksum": "2c3a1c49a16b88475a3eeb3f448a7b9547f493c0d1db16e91b374a7b46ae092f",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
-      "details_url": "https://github.com/phantomptr/ps5upload#readme"
+      "details_url": "https://github.com/phantomptr/ps5upload#readme",
+      "icon_key": "ps5upload"
     },
     {
       "id": "zftpd",
@@ -461,7 +492,8 @@
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
       "author": "seregonwar",
       "source": "https://github.com/seregonwar/zftpd",
-      "details_url": "https://github.com/seregonwar/zftpd#readme"
+      "details_url": "https://github.com/seregonwar/zftpd#readme",
+      "icon_key": "zftpd"
     },
     {
       "id": "zftpd-zhttp",
@@ -475,7 +507,8 @@
       "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
       "author": "seregonwar",
       "source": "https://github.com/seregonwar/zftpd",
-      "details_url": "https://github.com/seregonwar/zftpd#readme"
+      "details_url": "https://github.com/seregonwar/zftpd#readme",
+      "icon_key": "zftpd"
     },
     {
       "id": "ps5-smbd",
@@ -489,7 +522,8 @@
       "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
       "author": "Marice",
       "source": "https://github.com/Marice/ps5-smbd",
-      "details_url": "https://github.com/Marice/ps5-smbd#readme"
+      "details_url": "https://github.com/Marice/ps5-smbd#readme",
+      "icon_key": "ps5-smbd"
     },
     {
       "id": "ps5-pkg-manager",
@@ -503,7 +537,8 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "source": "https://github.com/itsPLK/ps5-pkg-manager",
-      "details_url": "https://github.com/itsPLK/ps5-pkg-manager#readme"
+      "details_url": "https://github.com/itsPLK/ps5-pkg-manager#readme",
+      "icon_key": "ps5-pkg-manager"
     },
     {
       "id": "ps5-app-dumper",
@@ -517,7 +552,8 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/ps5-app-dumper",
-      "details_url": "https://github.com/EchoStretch/ps5-app-dumper#readme"
+      "details_url": "https://github.com/EchoStretch/ps5-app-dumper#readme",
+      "icon_key": "ps5-app-dumper"
     },
     {
       "id": "ps5-lz4-game-compressor",
@@ -531,7 +567,8 @@
       "checksum": "e29d2c8c3c1f8718af8706db09b845d3732cef22058931a8b5d590f530382cde",
       "author": "gameboy829",
       "source": "https://github.com/gameboy829/PS5-LZ4-Game-Compressor",
-      "details_url": "https://github.com/gameboy829/PS5-LZ4-Game-Compressor#readme"
+      "details_url": "https://github.com/gameboy829/PS5-LZ4-Game-Compressor#readme",
+      "icon_key": "ps5-lz4-game-compressor"
     },
     {
       "id": "ps-patch-system",
@@ -545,7 +582,8 @@
       "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
       "author": "illusionyy",
       "source": "https://github.com/illusionyy/ps-patch-system",
-      "details_url": "https://github.com/illusionyy/ps-patch-system#readme"
+      "details_url": "https://github.com/illusionyy/ps-patch-system#readme",
+      "icon_key": "ps-patch-system"
     },
     {
       "id": "ps5-linux-loader",
@@ -559,7 +597,8 @@
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
       "source": "https://github.com/ps5-linux/ps5-linux-loader",
-      "details_url": "https://github.com/ps5-linux/ps5-linux-loader#readme"
+      "details_url": "https://github.com/ps5-linux/ps5-linux-loader#readme",
+      "icon_key": "ps5-linux-loader"
     },
     {
       "id": "pswloader",
@@ -573,7 +612,8 @@
       "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
       "author": "mr-Native",
       "source": "https://github.com/mr-Native/PSWloader",
-      "details_url": "https://github.com/mr-Native/PSWloader#readme"
+      "details_url": "https://github.com/mr-Native/PSWloader#readme",
+      "icon_key": "pswloader"
     },
     {
       "id": "elf-arsenal",
@@ -587,7 +627,8 @@
       "checksum": "cec800889364e4e8a4586989f27a1e31717b3b384683386b88deef9c78bc50dd",
       "author": "aloksaurabh",
       "source": "https://github.com/aloksaurabh/elf-arsenal",
-      "details_url": "https://github.com/aloksaurabh/elf-arsenal#readme"
+      "details_url": "https://github.com/aloksaurabh/elf-arsenal#readme",
+      "icon_key": "elf-arsenal"
     },
     {
       "id": "lapy-jb-daemon",
@@ -601,7 +642,8 @@
       "checksum": "13559b858fc33cc7fa3dc89e10dccf139070d99ee5d378dd75c969293700799e",
       "author": "ArkSama",
       "source": "https://github.com/ArkSama/PS5-Lapy-JB-Daemon",
-      "details_url": "https://github.com/ArkSama/PS5-Lapy-JB-Daemon#readme"
+      "details_url": "https://github.com/ArkSama/PS5-Lapy-JB-Daemon#readme",
+      "icon_key": "ps5-lapy-jb-daemon"
     },
     {
       "id": "ps5-date-time-sync",
@@ -629,7 +671,8 @@
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-browser-fullscreen",
-      "details_url": "https://github.com/owendswang/ps5-web-browser-fullscreen#readme"
+      "details_url": "https://github.com/owendswang/ps5-web-browser-fullscreen#readme",
+      "icon_key": "ps5-web-browser-fullscreen"
     },
     {
       "id": "ps5-web-browser-restore",
@@ -643,7 +686,8 @@
       "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-browser-fullscreen",
-      "details_url": "https://github.com/owendswang/ps5-web-browser-fullscreen#readme"
+      "details_url": "https://github.com/owendswang/ps5-web-browser-fullscreen#readme",
+      "icon_key": "ps5-web-browser-fullscreen"
     },
     {
       "id": "ps5-homeassistant",
@@ -657,7 +701,8 @@
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "author": "Marice",
       "source": "https://github.com/Marice/ps5-homeassistant",
-      "details_url": "https://github.com/Marice/ps5-homeassistant#readme"
+      "details_url": "https://github.com/Marice/ps5-homeassistant#readme",
+      "icon_key": "ps5-homeassistant"
     },
     {
       "id": "shsrv",
@@ -713,7 +758,8 @@
       "checksum": "55fd65a72a6e407c873abf25aa959ea0ab1a55b5fee3d2bffec972200339dd94",
       "author": "Kuroosh",
       "source": "https://github.com/Kuroosh/vice-mod-menu-ps5",
-      "details_url": "https://github.com/Kuroosh/vice-mod-menu-ps5#readme"
+      "details_url": "https://github.com/Kuroosh/vice-mod-menu-ps5#readme",
+      "icon_key": "vice-mod-menu-ps5"
     },
     {
       "id": "vi-patch",
@@ -727,7 +773,8 @@
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
       "source": "https://github.com/ZiZc3/VI-Patch",
-      "details_url": "https://github.com/ZiZc3/VI-Patch#readme"
+      "details_url": "https://github.com/ZiZc3/VI-Patch#readme",
+      "icon_key": "vi-patch"
     },
     {
       "id": "lpz-framegen",
@@ -741,7 +788,8 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "source": "https://github.com/Lilpez/LPZ-Framegen",
-      "details_url": "https://github.com/Lilpez/LPZ-Framegen#readme"
+      "details_url": "https://github.com/Lilpez/LPZ-Framegen#readme",
+      "icon_key": "lpz-framegen"
     },
     {
       "id": "vicetuner",
@@ -755,7 +803,8 @@
       "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
       "author": "HSgod",
       "source": "https://github.com/HSgod/ViceTuner",
-      "details_url": "https://github.com/HSgod/ViceTuner#readme"
+      "details_url": "https://github.com/HSgod/ViceTuner#readme",
+      "icon_key": "vicetuner"
     },
     {
       "id": "ps5-mvfg-auto",
@@ -769,7 +818,8 @@
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
       "source": "https://github.com/Swordpdf/ps5-mvfg",
-      "details_url": "https://github.com/Swordpdf/ps5-mvfg#readme"
+      "details_url": "https://github.com/Swordpdf/ps5-mvfg#readme",
+      "icon_key": "ps5-mvfg"
     },
     {
       "id": "ps5-mvfg",
@@ -783,7 +833,8 @@
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
       "source": "https://github.com/Swordpdf/ps5-mvfg",
-      "details_url": "https://github.com/Swordpdf/ps5-mvfg#readme"
+      "details_url": "https://github.com/Swordpdf/ps5-mvfg#readme",
+      "icon_key": "ps5-mvfg"
     },
     {
       "id": "gk-lzp-lsfg",

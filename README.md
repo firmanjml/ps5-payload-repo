@@ -30,5 +30,6 @@ https://raw.githubusercontent.com/firmanjml/ps5-payload-repo/main/payloads.json
 ## Notes
 
 - No binaries are hosted here. Every `url` points at a pinned upstream GitHub release asset, and every `checksum` is the SHA-256 digest GitHub reports for that asset.
+- Icons live in `icons.json` (referenced by `icons_url`), shrunk to the 12,288-character limit. They are each project's own logo or `icon0.png` where it has one, otherwise the author's GitHub avatar. Payloads without a usable image have no `icon_key` and use the manager's default icon.
 - Versions are pinned, so entries must be bumped when upstream publishes a new release (the checksum changes with it).
 - Payloads belong to their respective authors and licenses. Use only on hardware you own, and trust the sources you add.
