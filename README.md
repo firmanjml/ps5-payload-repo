@@ -18,12 +18,14 @@ https://raw.githubusercontent.com/firmanjml/ps5-payload-repo/main/payloads.json
 | :--- | :--- |
 | Homebrew Enablers | etaHEN, nexHEN, onionHEN |
 | Kernel & Loaders | kstuff-ng, elfldr, PS5 Unified Autoloader |
-| Networking | FTP Server (ftpsrv), nanoDNS, nanoDNS Encore |
-| File Management | PS5 Web File Manager, BFpilot |
-| Game Mounting | Kraken Mount, ShadowMountPlus |
+| Networking | FTP Server (ftpsrv), Web Server (websrv), nanoDNS, nanoDNS Encore |
+| File Management | PS5 Web File Manager, BFpilot, Haul, Disk Space Analyzer |
+| Game Mounting | Kraken Mount, ShadowMountPlus, ps4mount |
 | Cheats & Modding | CheatRunner, CheatSpecter, GTA VI Web Menu, Grand Theft Menu (two loaders) |
+| Dumping & Backup | PS5 Dump Forge, Garlic Save Manager |
 | Debugging | ps5debug-NG |
 | PSN & Accounts | NP Fake Signin, PS5 Account Activator |
+| Utilities | HearBridge, PrefBar, Hush, Orbit Play |
 
 ## Notes
 
