@@ -17,15 +17,15 @@ https://raw.githubusercontent.com/firmanjml/ps5-payload-repo/main/payloads.json
 | Category | Payloads |
 | :--- | :--- |
 | Homebrew Enablers | etaHEN, nexHEN, onionHEN |
-| Kernel & Loaders | kstuff-ng, elfldr, PS5 Unified Autoloader |
-| Networking | FTP Server (ftpsrv), Web Server (websrv), nanoDNS, nanoDNS Encore |
+| Kernel & Loaders | kstuff-ng, elfldr, PS5 Unified Autoloader, PS5 Linux Loader, PSWloader, Lapy JB Daemon |
+| Networking | FTP Server, nanoDNS, nanoDNS Encore, Web Server, zftpd, zftpd + HTTP, PS5 SMB Server, PS5 Home Assistant, Shell Server |
 | File Management | PS5 Web File Manager, BFpilot, Haul, Disk Space Analyzer |
 | Game Mounting | Kraken Mount, ShadowMountPlus, ps4mount |
-| Cheats & Modding | CheatRunner, CheatSpecter, GTA VI Web Menu, Grand Theft Menu (two loaders) |
-| Dumping & Backup | PS5 Dump Forge, Garlic Save Manager |
-| Debugging | ps5debug-NG |
+| Cheats & Modding | CheatRunner, CheatSpecter, GTA VI Web Menu, Grand Theft Menu (GTA VI), Grand Theft Menu (GTA VI) + ViceTuner, ps-patch-system |
+| Dumping & Backup | PS5 Dump Forge, Garlic Save Manager, PS5 App Dumper |
+| Debugging | ps5debug-NG, Klog Server, GDB Server |
 | PSN & Accounts | NP Fake Signin, PS5 Account Activator |
-| Utilities | HearBridge, PrefBar, Hush, Orbit Play |
+| Utilities | HearBridge, PrefBar, Hush, Orbit Play, PS5Upload, PKG Manager, LZ4 Game Compressor, Elf Arsenal, PS5 Date & Time Sync, Web Browser Fullscreen, Web Browser Restore Layout |
 
 ## Notes
 
