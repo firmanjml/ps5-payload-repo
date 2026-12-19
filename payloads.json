@@ -742,6 +742,20 @@
       "author": "Lilpez",
       "source": "https://github.com/Lilpez/LPZ-Framegen",
       "details_url": "https://github.com/Lilpez/LPZ-Framegen#readme"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "ViceTuner.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+      "description": "Unlock FPS, frame generation and VRR LFC for GTA VI on a jailbroken PS5. Also bundled in the Grand Theft Menu + ViceTuner loader, so don't send both.",
+      "version": "v2.4.0",
+      "last_update": "2026-12-16",
+      "category": "Cheats & Modding",
+      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
+      "author": "HSgod",
+      "source": "https://github.com/HSgod/ViceTuner",
+      "details_url": "https://github.com/HSgod/ViceTuner#readme"
     }
   ]
 }
