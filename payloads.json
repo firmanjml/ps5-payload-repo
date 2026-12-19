@@ -700,6 +700,48 @@
       "author": "ps5-payload-dev",
       "source": "https://github.com/ps5-payload-dev/gdbsrv",
       "details_url": "https://github.com/ps5-payload-dev/gdbsrv#readme"
+    },
+    {
+      "id": "vice-mod-menu",
+      "name": "Vice Mod Menu",
+      "filename": "Vice_Mod_Menu.elf",
+      "url": "https://github.com/Kuroosh/vice-mod-menu-ps5/releases/download/1.0.0.1/Vice_Mod_Menu.elf",
+      "description": "Miami Vice themed mod menu and overlay for GTA VI (PPSA38500) on PS5 FW 12.20: 254-vehicle spawner, weather and time controls, VI-Patch integration and persistent JSON config.",
+      "version": "1.0.0.1",
+      "last_update": "2026-11-29",
+      "category": "Cheats & Modding",
+      "checksum": "55fd65a72a6e407c873abf25aa959ea0ab1a55b5fee3d2bffec972200339dd94",
+      "author": "Kuroosh",
+      "source": "https://github.com/Kuroosh/vice-mod-menu-ps5",
+      "details_url": "https://github.com/Kuroosh/vice-mod-menu-ps5#readme"
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "description": "Patches for GTA VI (PPSA38500) on PS5: 60 FPS, Close Game Fix, Weather Fix and more.",
+      "version": "v1.9.5",
+      "last_update": "2026-12-06",
+      "category": "Cheats & Modding",
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
+      "author": "ZiZc3",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "details_url": "https://github.com/ZiZc3/VI-Patch#readme"
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
+      "description": "Frame generation for GTA VI (PPSA38500) on a jailbroken PS5: 30 to 60 FPS with MihawkGen + Guard and Lossless Scaling.",
+      "version": "v2.0",
+      "last_update": "2026-12-16",
+      "category": "Cheats & Modding",
+      "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
+      "author": "Lilpez",
+      "source": "https://github.com/Lilpez/LPZ-Framegen",
+      "details_url": "https://github.com/Lilpez/LPZ-Framegen#readme"
     }
   ]
 }
